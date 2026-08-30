@@ -1,0 +1,6 @@
+{
+  "name": "DzFireAlert - نظام رصد وإنذار حرائق الغابات في الجزائر عبر الأقمار الصناعية",
+  "description": "منصة وطنية متطورة لرصد وتحديد بؤر الحرائق في الجزائر بالاستشعار عن بعد وبيانات الأقمار الصناعية (NASA FIRMS, MODIS, VIIRS, Copernicus Sentinel, Europlant) مع نظام خرائط تفاعلي وتنبيهات فورية للمسؤولين والحماية المدنية.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
